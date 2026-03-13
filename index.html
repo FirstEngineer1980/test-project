@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Ben Medical - Coming Soon</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0a1628 0%, #0d2b4e 50%, #0a1a3a 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      padding: 40px 20px;
+      max-width: 700px;
+    }
+
+    .bigben-icon {
+      font-size: 5rem;
+      margin-bottom: 16px;
+      filter: drop-shadow(0 0 20px rgba(100, 180, 255, 0.5));
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .brand {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      background: linear-gradient(90deg, #64b4ff, #a8d8ff, #64b4ff);
+      background-size: 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmer 3s linear infinite;
+      margin-bottom: 8px;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+
+    .tagline-sub {
+      font-size: 0.95rem;
+      color: #64b4ff;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      margin-bottom: 40px;
+      opacity: 0.8;
+    }
+
+    .divider {
+      width: 80px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #64b4ff, transparent);
+      margin: 0 auto 40px;
+    }
+
+    .coming-soon {
+      font-size: 1.5rem;
+      font-weight: 300;
+      letter-spacing: 8px;
+      text-transform: uppercase;
+      color: #c8e4ff;
+      margin-bottom: 16px;
+    }
+
+    .description {
+      font-size: 1rem;
+      color: #7aabdc;
+      line-height: 1.8;
+      max-width: 480px;
+      margin: 0 auto 48px;
+    }
+
+    .pulse-ring {
+      width: 120px;
+      height: 120px;
+      border: 2px solid rgba(100, 180, 255, 0.3);
+      border-radius: 50%;
+      margin: 0 auto;
+      position: relative;
+      animation: pulse 2s ease-out infinite;
+    }
+
+    .pulse-ring::before {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border: 2px solid rgba(100, 180, 255, 0.5);
+      border-radius: 50%;
+      animation: pulse 2s ease-out infinite 0.4s;
+    }
+
+    .cross {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      color: #64b4ff;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(1.4); opacity: 0; }
+    }
+
+    .footer {
+      margin-top: 60px;
+      font-size: 0.75rem;
+      color: #3a6080;
+      letter-spacing: 2px;
+    }
+
+    /* Stars background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 20% 30%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 60% 70%, rgba(255,255,255,0.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 80% 20%, rgba(255,255,255,0.25) 0%, transparent 100%),
+        radial-gradient(1px 1px at 40% 80%, rgba(255,255,255,0.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 10% 60%, rgba(255,255,255,0.15) 0%, transparent 100%);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="bigben-icon">🏥</div>
+    <div class="brand">Big Ben Medical</div>
+    <div class="tagline-sub">Healthcare Excellence</div>
+    <div class="divider"></div>
+    <div class="coming-soon">Coming Soon</div>
+    <p class="description">
+      We are working hard to bring you an exceptional healthcare experience.
+      Our new platform will be launching shortly — stay tuned.
+    </p>
+    <div class="pulse-ring">
+      <div class="cross">✚</div>
+    </div>
+    <div class="footer">&copy; 2026 Big Ben Medical &nbsp;|&nbsp; All Rights Reserved</div>
+  </div>
+</body>
+</html>
